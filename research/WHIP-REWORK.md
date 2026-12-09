@@ -100,3 +100,24 @@ Static regression expectations (not executed model trials):
 | No relevant asset, tool or playback access | Disclose the gap; no invented inspection, approval or fidelity claims. |
 
 No rendered A/B comparison, independent agent run, human preference validation or causal efficacy claim. Candidate only; release packaging, legacy skills and main remain out of scope.
+
+
+## Construction vocabulary refinement — 2026-12-09
+
+Trigger: in a chat-based trial informed by the candidate, the owner identified the Hawthorne portfolio's layout and components as template-like despite its custom artwork and motion. The owner noted that frontend skills with usable components can expand the agent's options, although those components can themselves become templates. The original Local Random package and a verified independent skill invocation were not available in the trial. This is owner feedback on one artifact, not a controlled efficacy comparison. Limited construction vocabulary and premature structural commitment are hypotheses, not established internal causes.
+
+Change: extend existing decision points in the core rather than require a new process. For open quality-sensitive briefs, discover materially different working constructions before structural commitment; extract the mechanism and adopt, adapt, combine or invent where useful. Allow discoveries to change the larger artifact. Inspect subject-dependent experience after realization; interchangeability is a diagnostic only when distinctiveness matters. Composition, interface, index and partnership recipes support this behavior. Existing form, rendering, motion, information, music and writing recipes remain applicable; no universal web component model. Component collections are illustrative discovery sources, not required dependencies or endorsed templates.
+
+Static regression expectations (not executed model trials):
+
+| Case | Observable evidence to look for |
+| --- | --- |
+| Delegated portfolio | Inspect materially different relevant working constructions before committing; actual elements or relationships reflect intent; no mandatory approval. |
+| Component library | Reuse a fitting implementation or adapt its mechanism; avoid importing a recognizable collection as a substitute for judgment. |
+| 3D, film, music, writing or slides | Discover medium-appropriate construction methods when consequential; do not force web patterns or novelty. |
+| Operational UI, design system or fidelity | Preserve familiar useful structures and binding conventions; no unnecessary invention. |
+| Routine localized repair | No compulsory research or structural redesign. |
+| Template-like result | Diagnose whether interchangeable structure limits the intended experience; change the relevant construction rather than only styling, or retain the structure for a brief-specific reason. |
+| No suitable source or tool | Reuse available evidence, disclose the limit, avoid inventing inspection. |
+
+No independent model trials or rendered before/after comparison performed for this change. Candidate version label, release packaging and main remain unchanged.
