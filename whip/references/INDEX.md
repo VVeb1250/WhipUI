@@ -1,6 +1,6 @@
 # Capability index
 
-Read selectively for the creative outcome or bottleneck, not the file type alone. These are advisory, source-grounded recipes; none has been independently shown to outperform a research-enabled agent with Whip. External examples are links, not bundled or locally tested code. Check source version, license, dependencies and host support before adoption.
+Read selectively for the creative outcome or bottleneck, not the file type alone. This index is a starting collection, not a complete map of creative practice. When specialized knowledge is missing, identify the production bottleneck and consult relevant practitioner workflows, working examples, domain tools or reliable studies rather than forcing an unrelated recipe. These are advisory, source-grounded recipes; none has been independently shown to outperform a research-enabled agent with Whip. External examples are links, not bundled or locally tested code. Check source version, license, dependencies and host support before adoption.
 
 | Need / observed failure | Read | What it changes |
 | --- | --- | --- |
