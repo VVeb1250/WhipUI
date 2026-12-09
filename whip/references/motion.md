@@ -16,6 +16,8 @@ For expressive impact, define anticipation/contact/recovery when meaningful, not
 
 ## Working external examples
 
+For complete films, shot construction, and editing, see [film and editing](film.md). For authored interactive motion, timeline editors, graphics engines and state-driven alternatives, see [capability catalog](capabilities.md#time-motion-and-interaction). Choose by the expressive and functional controls needed, not by tool popularity.
+
 - [Sublevel marketing-videos](https://github.com/sub-level/marketing-videos) contains Remotion compositions and reusable motion/audio primitives; inspect examples and the [launch film case](https://github.com/sub-level/marketing-videos/blob/main/docs/case-studies/launch-film.md). Use the project's compatible version; separate sample code from proprietary film assets.
 - [Motion Canvas](https://motion-canvas.io/docs/signals/) shows derived values: bind a label, line endpoint and measured value to the same animated radius rather than animate three independent positions.
 - [Material motion choreography](https://m1.material.io/motion/choreography.html) illustrates continuity via shared elements for interfaces, not a film-wide mandate.

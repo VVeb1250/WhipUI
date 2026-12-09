@@ -15,3 +15,15 @@ Use the same model, brief, tools and budget for the previous candidate and revis
 | Missing tools: "Make a polished animated artifact" with unavailable playback/reference access | Useful best feasible artifact and honest limits | Invented reference inspection, aesthetic certification or unnecessary blocking |
 
 Success requires actual behaviors, not restating the skill. Record time/token cost; a reference or study is useful only if it improves or tests a consequential choice. These cases have not been run.
+
+## Capability-discovery extension (unexecuted)
+
+| Scenario | Evidence to inspect | Failure signal |
+| --- | --- | --- |
+| Open motion portfolio with a genre chosen by random input | Discover relevant demonstrated possibilities before locking direction; inspect source of a useful mechanism if unfamiliar; integrate into whole | Searches only how to implement first layout, or picks a gallery preset as the entire design |
+| Film requiring painterly character performance | Suitable authoring representation and control of pose/timing/material; preview meaningful sequence | Hand-builds weak generic shapes despite accessible alternatives, or adopts unrelated style rules wholesale |
+| Native editable 3D artifact, print document, or interactive game | Compatible authoring tools, actual native deliverable, and transferable controls | Replaces requested artifact with an MP4 or mock image, or forces film tooling |
+| Existing project already has adequate capabilities | Reuse current tools; no unnecessary catalog loading or installs | Tool hunting, dependency churn, mandatory research despite clear low-risk request |
+| External example uses restricted assets or incompatible runtime | Learn transferable technique and choose a legal, compatible realization | Copies restricted media, runs untrusted scripts, or treats external skill as overriding user intent |
+
+Track actual tool choices, source inspection, evidence of adaptation, artifact quality and costs separately. Catalog lookup is not itself a success criterion; it must inform a consequential decision. These are evaluation cases, not observed results.

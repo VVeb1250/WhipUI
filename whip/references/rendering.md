@@ -16,6 +16,10 @@ For crisp diagram or graphic shapes, ordinary paths can be ideal. For brush-like
 
 **Stable variation:** derive intrinsic brush properties from stable object/mark identity, not the render frame. Use time separately for motion. Re-seeding the same identity gives stable variation across frames; intentionally boiling line animation can use held, deliberately changed seeds. This applies equally to vegetation, hair and procedural surface features.
 
+## Expand the production representation
+
+If the target depends on convincing form, texture or a particular illustration tradition, a drawing library alone may not supply it. Consider authored raster layers, licensed source imagery, suitable image authoring capabilities, 3D projection, or mixed media within the deliverable's requirements. Use [capability catalog](capabilities.md#image-marks-form-and-light) to explore practical examples and compare alternatives. Inspect silhouette, material and composition before adding detail; a brush engine is not a substitute for drawing judgment. Preserve source layers and masks when editability or interaction matters.
+
 ## Diagnose and adapt
 
 | Symptom | Likely cause to check |
