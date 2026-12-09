@@ -12,6 +12,12 @@ Establish content hierarchy and relationships before styling every element. Use 
 
 Inspect actual text in relevant languages, font fallback, long labels, numerical alignment and line breaks. Recompose at breakpoints around the task and input method, rather than shrinking a desktop screenshot. Preserve meaningful identity and appropriate density. Use real content and assets with permission; no fabricated metrics/testimonials.
 
+## Discover and construct components
+
+For an open, quality-sensitive interface, investigate ways to represent content, navigate or act before fixing the page structure. Inspect relevant working interfaces, component implementations or interaction experiments for the mechanism: geometry, input/state, transitions, content relationships and responsive behavior. Existing product components, experimental web work (e.g. Codrops), and creative component collections (e.g. React Bits or Aceternity UI) are starting points, not required libraries or quality guarantees. Use local project examples first when suitable; check compatibility and reuse rights before adopting code or assets.
+
+Adopt a suitable component as-is, adapt its behavior, combine mechanisms, or construct a new element when the brief warrants it. Let a useful discovery reshape the surrounding layout or interaction rather than slotting it into a predetermined hero, grid or panel. Preserve discoverable navigation, semantic content, accessibility and input alternatives; do not sacrifice a functional convention merely to look distinctive. When an existing design system or fidelity target binds the work, use that vocabulary unless a change is authorized.
+
 ## Choose components for behavior, not appearance
 
 Read the project's framework/version, tokens, components, routes and tests. Look up existing components and their intended use, unsuitable cases, states and constraints before creating a replacement; use the project's supported primitives. For a new system, share semantic roles and tokens where repetition warrants it; allow bespoke expressive layout. Do not build a whole design system for a small artifact or replace the stack just to polish a screen.
@@ -32,7 +38,7 @@ Use appropriate semantics, accessible names, keyboard/pointer/touch support, vis
 
 | Symptom | Check / change |
 | --- | --- |
-| Generic visual world | Does the design reflect real content, brand and user job? Change the organizing concept, not only the font |
+| Generic visual world or interchangeable template | Would unrelated content fit with essentially the same experience? Where distinctiveness matters, inspect the component vocabulary and structure; change the representation, interaction or composition rather than only the font. Keep reusable patterns that serve the task. |
 | Hard to scan | Test actual content at use size; correct hierarchy, grouping and alignment before adding surfaces |
 | Lost in the product | Trace decisions and navigation with [UX](ux.md); relabeling alone may not repair the architecture |
 | Looks good only in mock | Inspect actual rendering, relevant breakpoints and reachable state transitions |
