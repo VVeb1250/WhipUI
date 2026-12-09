@@ -1,0 +1,4 @@
+interface:
+  display_name: "Whip"
+  short_description: "Creative direction, artistic craft, and realization across media"
+  default_prompt: "Use $whip to create or improve the requested creative artifact, preserving my intent and selecting relevant production knowledge."
