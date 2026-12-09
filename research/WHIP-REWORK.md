@@ -78,3 +78,25 @@ Added a selectively loaded UX recipe (goals, task/decision architecture, context
 | Fidelity/critique only | Preserve scope; do not redesign or implement without authorization. |
 
 No independent agent run, human usability study, implementation benchmark or accessibility certification was performed. Installer, invocation and main branch remain unchanged.
+
+
+## Decision-level prompt refinement — 2026-12-09
+
+Trigger: the owner rejected a locally randomized kinetic-sculptor portfolio as slop across the work, including its lack of distinctiveness. The example was produced in a chat simulation of Whip behavior, not by a verified invocation of this candidate. It is a motivating failure case, not evidence that this exact skill caused the failure. Suspected causes include structural convergence, weak primary artwork, conventional motion, a convenient representation and functional checks being mistaken for aesthetic evidence; the owner did not independently confirm these causes.
+
+Refinement: replace vague decision boundaries with actionable contrasts at existing decision points: structural exploration rather than style variation; concepts expressed in artifact decisions; early concrete quality anchors for open/quality-sensitive or unfamiliar consequential work; reject a production method that cannot express defining properties; inspect missing qualities before defending the artifact; compare repairs and change the causal hypothesis or method when a repair stalls. The index, composition and partnership recipes support these decisions without new skill layers or a compulsory process. Quality references are not templates or approval; no numerical taste score, fixed alternative count, required moodboard, new runtime dependency or mandatory subagent.
+
+Static regression expectations (not executed model trials):
+
+| Case | Observable evidence to look for in a future run |
+| --- | --- |
+| Delegated random portfolio | Inspect a relevant quality anchor, make an organizing decision that changes the actual experience, and use a viable artwork/motion method; no required approval round. |
+| Three cosmetically different concepts | Change a structural variable or give a brief-specific reason to keep the shared structure. |
+| Weak defining asset despite working UI | Change representation or asset method, or disclose the quality ceiling; a functional check cannot pass aesthetic quality. |
+| Repeated unsuccessful polish | Compare actual revisions, change a causal hypothesis/mechanism or stop honestly, preserve the stronger version. |
+| Explicit fidelity, localized edit, known low-risk method | Preserve the approved design; do not force divergence, research or prototypes. |
+| Dense operational UI or deliberate artistic friction | Preserve useful density or intended difficulty; novelty is not the objective. |
+| Passive art, film, music or writing | Calibrate and inspect in the appropriate medium, not a web-centric UX checklist. |
+| No relevant asset, tool or playback access | Disclose the gap; no invented inspection, approval or fidelity claims. |
+
+No rendered A/B comparison, independent agent run, human preference validation or causal efficacy claim. Candidate only; release packaging, legacy skills and main remain out of scope.

@@ -8,6 +8,14 @@ Identify what the audience should notice, experience or understand, at the actua
 
 Make the relationships concrete through position, extent, overlap, scale, value, contrast, direction and spacing. A visually loud accent only works against its surroundings. Use the brief's real content or physical subject to find the composition's organizing logic. Do not start by assigning decorative styles to every component.
 
+## Structural exploration
+
+Use when an open brief admits different experiences, or plausible concepts keep producing the same underlying artifact. First identify the invariant purpose and binding constraints. Change a structural variable rather than merely changing surface treatment: what appears first, what persists, which elements relate or compete, how a person participates, or how time and space are organized. Explore only enough to expose a meaningful alternative; do not force novelty into fidelity work, established workflows or localized repairs.
+
+Possible operations (select or invent one, not a checklist): invert figure/ground or reveal order; remove an assumed container or step; recompose grouping and relative scale; transfer a mechanism from another medium; shift viewpoint or agency; make time, material behavior or interaction determine structure. Keep what serves the purpose. Random inputs are prompts for discovery, not a requirement to depict every input literally.
+
+**Worked reasoning (illustrative, not tested):** a kinetic artist's portfolio might present works through a conventional gallery, a sequence of motion phases that explains each work, or a spatial encounter that reveals a sculpture through its moving shadow. These change browsing, composition and timing, not merely colors. Compare which best communicates the artist's work to visitors, and whether the required imagery and motion can actually be produced. An expressive encounter still needs discoverable access to the works and contact information. A film might instead change reveal order through framing or sound, while a repeated operational task might appropriately retain a familiar structure. Choose for the actual experience, not the unusualness of the mechanism.
+
 ## Construction mechanisms
 
 - **Grouped color:** choose a palette AND a distribution of it. In procedural art, assign color probability from region, direction or neighbors instead of drawing independently from the palette at every item. Preserve accent contrast where the task needs it. For an all-over pattern, even distribution may be intentional. [Tyler Hobbs, Color Arrangement](https://www.tylerxhobbs.com/words/color-arrangment-in-generative-art).
