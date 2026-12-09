@@ -121,3 +121,25 @@ Static regression expectations (not executed model trials):
 | No suitable source or tool | Reuse available evidence, disclose the limit, avoid inventing inspection. |
 
 No independent model trials or rendered before/after comparison performed for this change. Candidate version label, release packaging and main remain unchanged.
+
+
+## Discovery and artistic judgment refinement — 2026-12-09
+
+Trigger: the owner again rejected a chat-generated portfolio (LOW WATER) as template-like. That trial did not retrieve the actual candidate and cannot establish its efficacy. Static review of the actual candidate found overlapping instructions about structural exploration, discovery and inspection, but plausible low-effort compliance paths: conceptual labels instead of different constructions, post-hoc reference selection, treating a custom asset as sufficient originality, and functional evidence as a proxy for artistic quality. These are hypotheses, not observed internal model decisions.
+
+Change: consolidate open-brief discovery into the direction decision rather than leaving it primarily in realization. Treat the artifact category as purpose, keep construction provisional, use discoveries to generate concrete alternatives, and concentrate craft effort on the qualities that matter most to the experience. Realization carries construction decisions into the deliverable; review compares missing observable qualities as well as defects and changes construction when polish stalls. Index, composition, interface and partnership align with the core. No new component library, mandatory process, minimum option count, dependencies, or aesthetic score. A curated mechanism library remains a possible later capability improvement, not implemented here.
+
+Static regression review (expected behavior, not executed agent trials):
+
+| Case | Expected decision / observable evidence |
+| --- | --- |
+| Delegated random portfolio | Discovery shapes actual composition, elements or interaction before full implementation; strong artwork and motion receive effort according to impact; no approval gate. |
+| Different concepts, same construction | Expose concrete differences or retain familiar structure for its contribution to the brief. |
+| Custom visual in generic layout | Compare the total experience, not merely novelty of the artwork. |
+| Game, film, 3D, music, slides | Use medium-appropriate concrete possibilities and inspection, not a web-centric recipe. |
+| Conventional operational UI | Retain usable familiar patterns and meaningful density; novelty is not a requirement. |
+| Fixed fidelity, design system, localized repair | Preserve binding choices and avoid disproportionate discovery or redesign. |
+| Still slop | Separate target mismatch, capability limits and craft; compare material alternatives when useful, preserve what works. |
+| One-shot with unavailable sources or tools | Use supported alternatives and disclose limits; no fabricated evidence. |
+
+No independent agent run, rendered comparison, quality validation or packaging migration. Candidate only; main and released skills remain unchanged.
