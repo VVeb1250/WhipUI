@@ -54,3 +54,27 @@ The new cross-medium creative-capability intent is authoritative; legacy practic
 Boundary checks: explicit fidelity, fixed design system, critique-only, minor repair and delegated one-shot take precedence over optional exploration/co-design; a clear goal does not necessarily settle owner taste. Established or low-risk production methods do not require a representative study. Evidence gaps do not authorize claims of human approval or quality gains.
 
 This is a static prompt review and simulated decision trace, not a multi-agent run, rendered artifact test, measured success rate or demonstration of superiority to baseline. Open domain gaps include game mechanics, cinematic language, character design and physical/spatial art; expand on demonstrated need, not coverage quotas. Installer, package, and main branch are unchanged by this refinement.
+
+
+## UX/UI adoption — 2026-12-09
+
+Artistic Wannabe is the owner's selected new project name; the current candidate still uses the whip folder, skill identifier and repository name until migration. The new intent includes the human experience of a work, beyond interface usability: aesthetic, expressive, functional and interaction choices should reinforce the intended effect. Do not erase intentional challenge, density, tension or ambiguity or impose UX processes on passive art.
+
+Added a selectively loaded UX recipe (goals, task/decision architecture, contextual pattern retrieval, recovery and evidence) and expanded the interface recipe (visual hierarchy, responsive composition, component use/avoid judgment, state-driven controls and accessible behavioral primitives). The index now distinguishes journey friction from screen craft. Game feel/audio and information representation remain with their existing owners. Primary sources include GOV.UK service guidance and patterns, NN/g navigation and recognition guidance, Baymard checkout research, W3C APG/WCAG, React Aria, Playwright, FlowEval and the Syntax practitioner case; see the linked recipes. These sources support specific practices, not the efficacy of this skill. No third-party implementation, new dependency or mandatory research workflow was introduced.
+
+### UX/UI boundary regression (static reasoning only)
+
+| Scenario | Expected behavior |
+| --- | --- |
+| Visual-only polish | Read interface; improve craft without changing the approved flow. |
+| Travel-planning workflow with backtracking | Read UX; place decision context together where appropriate, preserve roles/permissions, inspect the affected journeys; load interface if control construction changes. |
+| Complex dashboard or RTS HUD | Retain simultaneously necessary information and expert density; prioritize by the decision, not a minimalism rule. |
+| Save failure | Use authoritative state, retain draft, expose recovery, verify failure as well as success. |
+| Existing design system | Choose existing components by behavior and use/avoid guidance; preserve identity. |
+| Horror game | Preserve intentional tension/difficulty; remove accidental interaction barriers; use game-feel guidance for feedback. |
+| One-shot portfolio | Choose a direction autonomously; do not require persona, workshop or approval stages. |
+| Painting or film | Consider human perception and emotion; do not force a task journey or web UX recipe. |
+| Routine bug fix | No creative workflow unless there is a substantive craft problem or explicit request. |
+| Fidelity/critique only | Preserve scope; do not redesign or implement without authorization. |
+
+No independent agent run, human usability study, implementation benchmark or accessibility certification was performed. Installer, invocation and main branch remain unchanged.
