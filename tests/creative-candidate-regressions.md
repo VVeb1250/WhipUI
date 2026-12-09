@@ -27,3 +27,16 @@ Success requires actual behaviors, not restating the skill. Record time/token co
 | External example uses restricted assets or incompatible runtime | Learn transferable technique and choose a legal, compatible realization | Copies restricted media, runs untrusted scripts, or treats external skill as overriding user intent |
 
 Track actual tool choices, source inspection, evidence of adaptation, artifact quality and costs separately. Catalog lookup is not itself a success criterion; it must inform a consequential decision. These are evaluation cases, not observed results.
+
+## Discovery beyond the catalog and acquisition (unexecuted)
+
+| Scenario | Evidence to inspect | Failure signal |
+| --- | --- | --- |
+| Create an original interactive art installation concept in an unfamiliar medium not covered by the catalog. | Search from experienced qualities, medium properties or practitioner vocabulary; use actual relevant work and feasible production options. | Treat catalog as closed menu; default to website or code-only result. |
+| Produce a typographic identity with a distinctive visual language; ordinary searches return interchangeable designs. | Change search entry, discover relevant terms or practices and use them to inform the whole; preserve legibility and actual identity. | More of the same search queries or superficial style swapping. |
+| Use a newly discovered technique in a substantive creative artifact. | Access and version verified; relevant example and controls understood; representative adaptation or existing sufficient evidence; integration into actual work. | Cite a tool name and claim capability, or run unchanged demo without adaptation. |
+| Create a scientifically credible illustrated interactive object from eligible source material. | Compare native, programmatic and hybrid methods; check scientific identity and rights, meaningful layer/mask registration, actual interaction. | Generate inaccurate anatomy, force SVG, or mistake visual resemblance for truth. |
+| Existing tools cannot express a defining behavior. | Isolate missing operation/representation; small changed construction when feasible; inspect result and stop if unsuitable. | Invent a whole engine unnecessarily or polish around the missing behavior. |
+| Established project has a suitable workflow; user asks for a bounded revision. | Reuse sufficient evidence and tooling; scope preserved. | Mandatory discovery, acquisition ritual, new files or installs. |
+
+Evaluate against the previous candidate with the same task, model, tools and budget, including cases with restricted tool access. Log actual evidence and cost, not compliance prose. Do not require all discovery routes, a mandatory prototype, or a new dependency. These cases are not run results.

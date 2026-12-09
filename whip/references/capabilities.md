@@ -4,7 +4,20 @@ Selective external entry points, not a style menu, bundled dependencies or a ran
 
 ## Find a usable capability
 
+When you do not know what to look for, or cannot turn a discovered method into usable control, read [discovery and acquisition](discovery.md). The catalog is deliberately incomplete; do not infer that missing disciplines, methods or tools are unsuitable.
+
 Start with an expressive property or a promising demonstrated possibility, not just a tool name. Inspect the actual result (or acknowledge if only documentation is accessible) and the implementation that produces it. Find the smallest relevant example and learn its representation, meaningful artistic controls, runtime/authoring requirements, and constraints. Check whether it contributes to the whole and whether it can be adapted without inheriting incidental style, structure or assets. Existing tools, native features and proven project capabilities may be the best choice. Search beyond this catalog when an important possibility is missing. Do not install everything; use trusted, compatible versions and inspect licenses of code, media, fonts and dependencies separately.
+
+## Vocabulary and asset discovery entry points
+
+These are browseable collections and demonstrations, not prescribed styles or an exhaustive artistic atlas.
+
+| Explore | Entry point and use |
+| --- | --- |
+| Lettering, editorial composition, graphic history and type specimens | [Letterform Archive Online Archive](https://letterformarchive.org/online-archive/): browse actual artifacts using the collection's vocabulary, compare treatments and follow unfamiliar terms. Viewing access is not blanket reuse permission. |
+| Historical art, objects, costume and visual culture | [Met Open Access](https://www.metmuseum.org/hubs/open-access) and [Cleveland Museum of Art API](https://www.clevelandart.org/open-access-api): search collection terms, inspect work and metadata, obtain item-level eligible images. |
+| Natural history, material culture, specimen references | [Smithsonian Open Access tools](https://www.si.edu/openaccess/devtools) and [NMNH data access](https://naturalhistory.si.edu/research/idsc/data-access): look for source photographs, specimen records and 3D data. Some records have only open metadata; verify individual media rights and scientific identity. |
+| Unfamiliar computational art and visual mechanisms | [OpenProcessing](https://openprocessing.org/), [Processing examples](https://processing.org/examples/), [Book of Shaders examples](https://thebookofshaders.com/examples/): browse demonstrated outcomes and trace their construction; inspect sketch-specific rights, dependencies and actual runtime. |
 
 ## Image, marks, form and light
 
