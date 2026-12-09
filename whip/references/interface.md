@@ -1,28 +1,44 @@
-# Interface craft and UX
+# Interface craft — visual design and real interaction
 
-Use for websites, application UI, responsive interfaces, product flows and UI polish. Preserve the useful design/engineering distinctions of WhipUI 3.0 while keeping them scoped to interfaces.
+Use for websites, apps, game interfaces, responsive screens and UI polish. If the main uncertainty is what people need to accomplish, find or decide, start with [UX](ux.md). For visual explanation rather than interface controls see [information design](information.md).
 
-## Ground the visual world in the product
+## Give the product a visual identity
 
-Use actual content, audience, device, workflows, brand, constraints, existing code and design system. For a new expressive surface, identify a meaningful organizing gesture from real product material (e.g. a sensor trace, a portfolio artifact, a game interaction) rather than default decoration. Operational interfaces may need quiet repeatable patterns; marketing can permit dramatic editorial pacing. A fidelity task preserves the target; extension follows incumbent conventions; polish should not silently redesign. A critique does not authorize edits.
+Use actual content, audience, device, brand, workflows, constraints and existing design system. For an open brief, derive an organizing gesture from real material (e.g. a sensor trace, portfolio artifact, game interaction), not default decoration. Operational UI may need restrained repeatability; editorial or entertainment surfaces can be dramatic. Fidelity preserves the target; extension follows incumbent conventions; polish does not silently redesign.
 
-## Structure and interaction
+Establish content hierarchy and relationships before styling every element. Use type scale, weight, line length, alignment, grouping, spacing, surface contrast and imagery to express roles. Align comparable values; use consistent spacing within related groups and meaningful separation between them. Cards are appropriate for genuinely comparable items; a boundary should convey grouping, state or affordance. See [composition](composition.md) for broader visual construction.
 
-For a primary task identify trigger, necessary information, action, feedback, errors/recovery and completion. Prioritize content by the job, not by which components exist. Use type, grouping, position and contrast to make states legible. Only use a surface boundary when it communicates a grouping, affordance or state. Cards and grids are suitable for genuinely comparable items; don't force storytelling or relationships into them. See [information design](information.md) when the main problem is representation.
+**Illustrative construction:** for an inventory screen, make item identity and the available action legible at scanning distance. Align quantities for comparison, group variant details with the item, and distinguish unavailable from selected states without relying on color alone. Repeated rows may serve an operational list better than elaborate individual cards; a collectible gallery may instead benefit from expressive tiles.
 
-Test real text at real sizes and languages, including font fallback, long labels, numerical alignment and line breaks. Mobile is its own composition and interaction context, not a scaled screenshot. Semantic color and visible focus matter; do not convey important state only via color. Use accurate content and real assets with permission; no fabricated metrics/testimonials or placeholder masquerading as real evidence.
+Inspect actual text in relevant languages, font fallback, long labels, numerical alignment and line breaks. Recompose at breakpoints around the task and input method, rather than shrinking a desktop screenshot. Preserve meaningful identity and appropriate density. Use real content and assets with permission; no fabricated metrics/testimonials.
 
-## Real implementation
+## Choose components for behavior, not appearance
 
-Read the project's framework/version, tokens, components, routes and existing tests. Implement the requested flow and reachable states (loading, empty, error, success, selected, disabled, focus as relevant), not every possible state indiscriminately. Use native semantics and keyboard/pointer/touch support; avoid fake controls. Reuse semantic components where repetition is real, permit bespoke layout where the approved concept requires it. Do not replace stack or install unrelated dependencies to solve a small creative task.
+Read the project's framework/version, tokens, components, routes and tests. Look up existing components and their intended use, unsuitable cases, states and constraints before creating a replacement; use the project's supported primitives. For a new system, share semantic roles and tokens where repetition warrants it; allow bespoke expressive layout. Do not build a whole design system for a small artifact or replace the stack just to polish a screen.
 
-For motion, tie changes to interaction or communication, preserve user control, and use [motion](motion.md) when choreography is the bottleneck. Respect reduced-motion requirements.
+The [Syntax agent-ready design-system case](https://youcancallmeben.design/case-studies/syntax-agents) reports a small prototype experiment with curated component selection guidance. Transfer its use/avoid judgment, not its entire harness; this is practitioner evidence, not general causal proof.
 
-## Practical diagnosis
+Retrieve relevant established patterns by function. [GOV.UK patterns](https://design-system.service.gov.uk/patterns/) provide public-service examples for forms, review and recovery. [ARIA APG](https://www.w3.org/WAI/ARIA/apg/patterns/) describes keyboard, semantics and focus expectations for common widgets. Prefer suitable native controls. In compatible React projects, [React Aria](https://react-aria.adobe.com/) offers behavior and accessibility primitives that can be styled independently. Check actual version and existing capabilities; do not install it by default or treat a library as proof of accessibility.
 
-- Generic: replace the brand words hypothetically; if nothing changes, inspect whether the visual concept is tied to actual content and user job. Don't mistake unusual fonts for identity.
-- Hard to scan: inspect hierarchy and grouping before increasing colors, borders and headings.
-- Looks good only in mock: test actual content, loading/error cases, breakpoints and real control behavior.
-- User says "still slop": use [creative partnership](partnership.md) if taste or direction is unclear; if implementation fails, compare render and reference, then address cause.
+## State-driven implementation
 
-Inspect the actual served revision and relevant viewport(s); exercise primary journeys where behavior matters. A successful build does not prove visual/interaction quality. Distinguish designer heuristics from actual usability evidence; don't claim research participants when none exist. Derived from WhipUI 3.0 art-direction, visual-craft, engineering and UX practices in the same repository.
+For each important control, relate trigger, authoritative state, pending operation, outcome and possible recovery. Implement relevant reachable states, not every hypothetical state. Make available actions and consequences intelligible; avoid fake controls or premature success feedback. Preserve user work when appropriate; handle interruption, duplicate submissions, permissions and conflicts where relevant.
+
+**Illustrative save interaction:** draft changes remain local during a pending save; successful confirmation follows the authoritative result. On failure retain the draft, expose a retry or alternative, and explain what is still unsaved. Do not display "Saved" because a button was pressed. If the artifact is explicitly a prototype, simulate meaningful states and disclose what is not wired.
+
+Use appropriate semantics, accessible names, keyboard/pointer/touch support, visible focus and logical focus order. For example, a custom dialog needs opening/closing behavior, appropriate focus management and keyboard support, not just an overlay. Consult [WCAG 2.2](https://www.w3.org/TR/WCAG22/) for applicable web criteria. Tie motion to interaction or communication; preserve control and respect reduced-motion needs (see [motion](motion.md)). Use [experience](experience.md) for game or audiovisual feedback.
+
+## Repair with evidence
+
+| Symptom | Check / change |
+| --- | --- |
+| Generic visual world | Does the design reflect real content, brand and user job? Change the organizing concept, not only the font |
+| Hard to scan | Test actual content at use size; correct hierarchy, grouping and alignment before adding surfaces |
+| Lost in the product | Trace decisions and navigation with [UX](ux.md); relabeling alone may not repair the architecture |
+| Looks good only in mock | Inspect actual rendering, relevant breakpoints and reachable state transitions |
+| Custom control is fragile | Use native or compatible behavioral primitives; verify focus, input and state |
+| Still slop | Diagnose target, relationships or craft failure; use [creative partnership](partnership.md) if taste remains unclear |
+
+Inspect the actual delivered revision at relevant viewing sizes. Exercise representative actions and recovery; use existing browser tests or [Playwright accessibility checks](https://playwright.dev/docs/accessibility-testing) when compatible. Automated scans catch only some issues; manual interaction and human studies serve different purposes. A passing build, screenshot or scan does not certify usability, aesthetic approval or accessibility conformance. Disclose evidence limits. Repair within the authorized scope.
+
+Original synthesis of practitioner workflows, standards and earlier WhipUI interface practices; no external component code or assets bundled, no measured quality claim.
