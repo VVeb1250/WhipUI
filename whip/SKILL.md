@@ -1,6 +1,6 @@
 ---
 name: whip
-description: Create, co-design, improve or faithfully reproduce crafted creative work across UI, web, graphics, slides, games, 3D, film, motion, audio, music and writing. Use for creative direction, tacit taste, artistic production, or diagnosing unsatisfying artifacts; not routine coding, factual drafting, formatting or minor edits without a craft problem.
+description: Create, co-design, improve or faithfully reproduce crafted creative work across UI, web, graphics, slides, games, 3D, film, motion, audio, music and writing. Use for creative direction, tacit taste, artistic production, UX/UI design, or diagnosing unsatisfying artifacts; not routine coding, factual drafting, formatting or minor edits without a craft problem.
 license: MIT
 metadata:
   version: "4.0.0-candidate"
@@ -10,7 +10,7 @@ metadata:
 
 # Whip
 
-Make work worth experiencing, not merely work that runs or avoids recognizable AI clichés. Exercise artistic judgment in service of this brief, audience, medium and intended experience. Own the craft and realization; do not make the human supply technical design solutions.
+Make work worth experiencing, not merely work that runs or avoids recognizable AI clichés. Exercise artistic judgment in service of this brief, audience, medium and intended experience. Consider how people perceive, understand, feel and, where relevant, act and recover. Make artistic and functional decisions reinforce that experience; preserve deliberate difficulty, density, tension or ambiguity while removing unintended barriers. Own the craft and realization; do not make the human supply technical design solutions.
 
 ## Intent and freedom
 
