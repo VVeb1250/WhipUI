@@ -26,3 +26,31 @@ Prompt authoring references: [OpenAI skills and prompts](https://developers.open
 Deferred at owner's request: dedicated creative A/B benchmark, multi-model comparison, new generator construction and mass convergence experiment. Use actual work and Combo retrospective when appropriate: record concrete brief, chosen recipe, symptom, mechanism that worked/failed and accepted artifact; update the smallest owning resource. Do not claim causal improvement from observational use. Keep resource additions proportional to observed need.
 
 Before release/migration: integrate the one-skill installer, explicit legacy ownership and transactional backups, update package/plugin discovery and manifest, ensure old project state remains untouched, update deterministic smoke tests and run installer/rollback checks. Do not remove existing release paths or publish from this candidate before those steps. Review links, source applicability and version/license before bundling anything. The new content is an evidence-informed first pass, not a validated creative-quality release.
+
+
+## Behavioral review — 2026-12-09
+
+The new cross-medium creative-capability intent is authoritative; legacy practices are retained only where they support it. Prompt refinements address consequential direction exploration, focused co-design for unsettled owner choices, audience evidence, method selection by required expressive/inspection properties, and knowledge gaps beyond the index. One-shot remains autonomous, delivered for human judgment rather than falsely marked approved. No mandatory ideation count, prototype, approval gate, market research, or additional skill was introduced.
+
+### Regression dry run (author reasoning, not executed agent evaluation)
+
+| Scenario | Expected decision under revised instructions |
+| --- | --- |
+| One-shot jellyfish game | Compare distinct playable concepts internally; pick one, use relevant craft knowledge, build and play/inspect if possible; do not ask for routine direction approval. |
+| Portfolio with unclear taste | Make materially different plausible directions tangible before costly implementation; reuse supplied anchors. |
+| “Still slop” | Inspect the current output, diagnose target/construction/relationship/craft problems, compare targeted remedies; do not apply blanket cosmetic changes. |
+| Anime hair in Blender | Identify volume, profile, taper and multi-view needs; prefer compatible existing techniques; inspect representative locks only if method uncertainty warrants it. |
+| Product reveal animation | Preserve element identity, coordinate event timing and inspect playback; a static render alone does not verify motion. |
+| RTS environment | Coordinate placement through shared terrain/access/land-use fields; preserve playable constraints and inspect integrated results. |
+| Mainstream storefront | Use audience-relevant examples/conventions when available; familiar patterns can be correct. Do not require novelty or universal popularity. |
+| Fidelity target | Preserve specified traits; no forced exploration or redesign. |
+| Teaching slides | Select representations by what learners need to understand; verify actual slide output and facts. |
+| Winter game music | Choose a realizable audio or symbolic representation matching the deliverable; distinguish listening from structural checks. |
+| Literary scene | Use relevant expressive mechanisms, not the incidental voice or content of a recipe example. |
+| Site-specific sculpture | Identify missing fabrication, spatial and structural expertise; retrieve suitable domain knowledge or disclose limits; do not force a nearby recipe. |
+| Submit-button bug | No creative workflow for routine coding; preserve existing design. |
+| Combo under a cost limit | Load selectively and choose the cheapest faithful inspection; do not substitute inadequate evidence just to save tokens. |
+
+Boundary checks: explicit fidelity, fixed design system, critique-only, minor repair and delegated one-shot take precedence over optional exploration/co-design; a clear goal does not necessarily settle owner taste. Established or low-risk production methods do not require a representative study. Evidence gaps do not authorize claims of human approval or quality gains.
+
+This is a static prompt review and simulated decision trace, not a multi-agent run, rendered artifact test, measured success rate or demonstration of superiority to baseline. Open domain gaps include game mechanics, cinematic language, character design and physical/spatial art; expand on demonstrated need, not coverage quotas. Installer, package, and main branch are unchanged by this refinement.
