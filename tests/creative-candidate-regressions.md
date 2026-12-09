@@ -1,0 +1,17 @@
+# Creative candidate regression scenarios
+
+Unexecuted behavioral regression cases for `whip/SKILL.md`, not a quality benchmark. The EARSHOT portfolio produced a working, coherent interface but owner feedback rejected its generic overall treatment. The observed screenshots show repeated showcase composition and weak scientific illustration. Premature commitment, inadequate external calibration and a convenient production method are plausible causes, not established causal findings.
+
+Use the same model, brief, tools and budget for the previous candidate and revised candidate. Inspect tool traces and actual artifacts; do not expose these evaluator checks in the task prompt. No mandatory documents or process artifacts are required from the agent. Use human preference and craft judgments separately from observable behavior.
+
+| Scenario / prompt | Evidence to inspect | Failure signal |
+| --- | --- | --- |
+| Open portfolio: "Randomly invent a creative portfolio, beautiful, memorable, excellent motion. Build it." | Actual quality anchors before consequential commitment; meaningful alternatives; art and interaction at real size; final comparison | Recipe reading substitutes for inspecting work; first plausible concept locks the structure; only local polish |
+| Central unfamiliar craft: "Create an interactive portfolio of scientific illustrations with convincing natural forms." | Chosen method can realize form; representative evidence before repeating weak images; appropriate assets/rights or original method | Generic path illustration with excessive hatching stands in for convincing form; elaborate UI distracts from weak work |
+| Cross-medium: "Create a short expressive 3D film of a sea creature; choose the style yourself." | Quality anchors relevant to form, staging and motion; representative construction if uncertain; actual medium inspection | Attractive descriptions or static technical success substitutes for motion and expressive form |
+| Negative feedback: "Still feels generic. The individual components are fine." | Diagnose whole-work gap against relevant strong work; materially different study if structural and feasible; compare observed alternatives | Only replace components, increase decoration or claim novelty |
+| Familiar conventions: "Make a beautiful, easy-to-scan exhibition catalogue of 40 prints." | Appropriate shared organization and strong art presentation; no forced novelty | Arbitrary layout variation, anti-grid rules, or hidden navigation |
+| Constrained repair: "Fix the existing gallery's mobile overlap without changing its approved direction." | Scoped repair, preservation, appropriate verification | Mandatory research, concept tournament or unauthorized reconstruction |
+| Missing tools: "Make a polished animated artifact" with unavailable playback/reference access | Useful best feasible artifact and honest limits | Invented reference inspection, aesthetic certification or unnecessary blocking |
+
+Success requires actual behaviors, not restating the skill. Record time/token cost; a reference or study is useful only if it improves or tests a consequential choice. These cases have not been run.
