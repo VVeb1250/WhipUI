@@ -10,7 +10,7 @@ Make the relationships concrete through position, extent, overlap, scale, value,
 
 ## Structural exploration
 
-Use when an open brief admits different experiences, or plausible concepts keep producing the same underlying artifact. First identify the invariant purpose and binding constraints. Change a structural variable rather than merely changing surface treatment: what appears first, what persists, which elements relate or compete, how a person participates, or how time and space are organized. Explore only enough to expose a meaningful alternative; do not force novelty into fidelity work, established workflows or localized repairs.
+Use when an open brief admits different experiences, or plausible concepts keep producing the same underlying artifact. First identify the invariant purpose and binding constraints. Change a construction or structural variable rather than merely changing surface treatment: what elements exist, how they are represented or made, what appears first, what persists, which elements relate or compete, how a person participates, or how time and space are organized. Before fixing the composition, inspect a relevant example of a materially different construction or experience; extract its usable logic and let it change the elements or relationships if that serves the brief. Explore only enough to expose a meaningful alternative; do not force novelty into fidelity work, established workflows or localized repairs.
 
 Possible operations (select or invent one, not a checklist): invert figure/ground or reveal order; remove an assumed container or step; recompose grouping and relative scale; transfer a mechanism from another medium; shift viewpoint or agency; make time, material behavior or interaction determine structure. Keep what serves the purpose. Random inputs are prompts for discovery, not a requirement to depict every input literally.
 
@@ -32,6 +32,6 @@ A forest scene can use a repeated dense canopy as atmosphere while keeping a rea
 
 ## Repair
 
-Compare the artifact as a thumbnail or at real use size, then inspect the relevant relationships. If every element competes, adjust relative contrast and density rather than polishing all individually. If a composition is monotonous, change the grouping or hierarchy before styling. If an approved composition already fits, preserve it and fix local defects. Check content and function; a beautiful screenshot does not prove a usable game or interface.
+Compare the artifact as a thumbnail or at real use size, then inspect the relevant relationships. If every element competes, adjust relative contrast and density rather than polishing all individually. If a composition is monotonous, change the grouping or hierarchy before styling. If an approved composition already fits, preserve it and fix local defects. For a brief requiring distinctiveness, imagine substituting unrelated subject matter while keeping the same composition and behavior: if the experience barely changes, examine whether the structure is doing enough expressive work. Reuse is not itself a defect. Check content and function; a beautiful screenshot does not prove a usable game or interface.
 
 These are source-informed construction choices, not a measured creativity or beauty score.
