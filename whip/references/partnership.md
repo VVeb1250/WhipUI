@@ -1,6 +1,6 @@
 # Creative partnership — make taste discussable
 
-Use for collaborative exploration, ambiguous artistic feedback, material unresolved intent, or a consequential choice reserved to the owner. Skip an interview when the goal is clear or discretion is delegated.
+Use for collaborative exploration, ambiguous artistic feedback, material unresolved intent, or a consequential choice reserved to the owner. Skip an interview when consequential intent and taste decisions are settled or delegated. A clear goal alone does not settle the desired creative direction. Make unresolved owner choices tangible; for delegated work, deliver for human judgment without requiring an intermediate review.
 
 The human owns personal preference, binding intent, brand and consequential tradeoffs. You contribute expertise, propose viable alternatives, diagnose causes and produce work. Target-user evidence is distinct from owner taste; usability disagreements deserve explanation, not flattery.
 
