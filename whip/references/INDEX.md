@@ -12,12 +12,13 @@ Read selectively for the creative outcome or bottleneck, not the file type alone
 | Terrain, buildings, roads and foliage clash; floating assets, samey seeds | [Environment](environment.md) | Shared spatial context, placement, procedural variation |
 | Gameplay feels weak or noisy; audio and visual feedback disagree | [Experience](experience.md) | Tuning, event-driven feedback, audio representation |
 | Card/grid defaults, confusing charts or slides, diagram relationships missing | [Information design](information.md) | Meaning-first encoding, editable geometry, visual evidence |
-| New or existing UI needs expressive craft and practical usability | [Interface](interface.md) | Product identity, flow, responsive and interaction craft |
+| Users get lost, backtrack, cannot decide or recover; workflow/UX redesign | [UX](ux.md) | Human goals, task architecture, context, journey evidence |
+| Interface lacks visual identity, clear controls, responsive layout or reliable states | [Interface](interface.md) | Visual craft, component selection, state-driven interaction |
 | Music is mechanically valid but lacks phrase, variation or intended character | [Music](music.md) | Musical representation, motif, arrangement, conditioning |
 | Prose is generic, revision merely changes words, story loses continuity | [Writing](writing.md) | Voice, expert repairs, narrative state |
 | Taste unclear; user says "still slop"; references conflict; user wants collaboration | [Creative partnership](partnership.md) | Authority, tangible contrast, feedback diagnosis |
 
-Cross-medium: read the single most relevant entry first. A game can need form, environment and experience, but a hair-only repair does not. A slide can need information design and composition, but a factual correction does not. Follow a second reference only when it changes the work.
+Cross-medium: read the single most relevant entry first. A game can need form, environment and experience, but a hair-only repair does not. A slide can need information design and composition, but a factual correction does not. Open UX for journey/decision friction, interface for screen craft and control behavior; use both only when both problems matter. Passive creative work does not require a UX workflow. Follow a second reference only when it changes the work.
 
 ## Adopting a source
 
